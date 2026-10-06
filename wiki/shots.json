@@ -1,0 +1,7 @@
+{"shots": [
+  {"from": "run/booth/screenshots/booth-drive-fast.png", "to": "img/boat.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-drive-turn.png", "to": "img/turn.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-wake-speed-top.png", "to": "img/from-above.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-swim.png", "to": "img/swimmer.webp", "crop": [0, 60, 854, 480]},
+  {"from": "run/booth/screenshots/booth-splash.png", "to": "img/splash.webp", "crop": [0, 60, 854, 480]}
+]}

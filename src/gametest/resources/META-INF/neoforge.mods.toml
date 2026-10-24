@@ -8,7 +8,7 @@ license="AGPL-3.0-or-later"
 modId="beautifulwake_gametest"
 version="1.0.0"
 displayName="Beautiful Wake Booth"
-authors="Rusty Shackleford"
+authors="Chunkworks"
 description='''
 The photo booth: a pool, a boat, and pictures of its wake.
 '''

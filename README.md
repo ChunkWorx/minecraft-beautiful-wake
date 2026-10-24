@@ -176,4 +176,4 @@ own, never shipped. `devtools/art/build.py` writes every texture.
 
 ## License
 
-AGPL-3.0-or-later. Copyright (C) 2026 Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright (C) 2026 Chunkworks.
